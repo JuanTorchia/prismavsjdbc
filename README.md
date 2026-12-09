@@ -1,5 +1,9 @@
 # Prisma vs JDBC: laboratorio reproducible
 
+[![CI](https://github.com/JuanTorchia/prismavsjdbc/actions/workflows/ci.yml/badge.svg)](https://github.com/JuanTorchia/prismavsjdbc/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**Resultado:** la forma de la query y el N+1 explican más que la etiqueta ORM/JDBC; el resultado versionado se valida con el [quickstart](examples/README.md).
+
 English version: [README.en.md](README.en.md)
 
 Articulo relacionado:
